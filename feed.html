@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Welcome <span id="loggedUser"></span></h2>
+
+<div class="box">
+    <h3>Create Post</h3>
+    <textarea id="postContent" placeholder="Write something..."></textarea><br><br>
+    <input type="file" id="postImage"><br><br>
+    <button onclick="createPost()">Post</button>
+</div>
+
+<h3>All Posts</h3>
+<div id="feed"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

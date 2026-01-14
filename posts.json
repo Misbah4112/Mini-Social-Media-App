@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "username": "misbah_12345",
+    "content": "Good Morning!",
+    "image": "5a02fd98cb755eb929972ff1a90877da",
+    "likes": [],
+    "comments": [
+      {
+        "username": "misbah_12345",
+        "text": "Amazing!",
+        "time": 1768397049010
+      }
+    ],
+    "timestamp": 1768397036794
+  }
+]

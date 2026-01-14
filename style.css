@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f7;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+
+.box {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    margin: 80px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.08);
+}
+
+input, textarea {
+    width: 90%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 70px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #0066ff;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0047cc;
+}
+
+#responseText {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+#feed {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.post {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.07);
+    text-align: left;
+}
+
+.post h4 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.post p {
+    margin: 8px 0;
+}
+
+.post img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.post input {
+    width: 80%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.post button {
+    margin-top: 5px;
+}
+
+.create-post-box {
+    width: 90%;
+    max-width: 600px;
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+#loggedUser {
+    color: #444;
+    font-weight: bold;
+}
